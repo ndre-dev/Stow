@@ -1,0 +1,21 @@
+name: Something is wrong
+description: Stow did something you did not expect
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Please take private file names out of text and pictures first.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can someone else make it happen?
+  - type: input
+    id: versions
+    attributes:
+      label: Stow and macOS versions
+      description: "**About Stow** in the Stow menu shows the version."
