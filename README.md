@@ -49,7 +49,7 @@ You need a Mac with Apple silicon and macOS 27. Turn on Apple Intelligence in Sy
 ### Homebrew
 
 ```
-brew install --cask ndre-dev/tap/stow
+brew install ndre-dev/tap/stow-app
 ```
 
 Homebrew puts `Stow.app` in your Applications folder and clears the quarantine flag, so it opens without a Gatekeeper prompt. Run `brew upgrade` to update it.

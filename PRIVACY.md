@@ -73,7 +73,7 @@ Stow is not in Apple's App Sandbox, because it works in folders that you choose 
 3. Quit Stow, and move `Stow.app` to the Trash.
 4. Delete `~/Library/Application Support/Stow` and `~/Library/Preferences/dev.ndre.stow.plist`.
 
-With Homebrew, `brew uninstall --zap --cask stow` does steps 3 and 4.
+With Homebrew, `brew uninstall --zap --cask stow-app` does steps 3 and 4.
 
 To forget one folder only, Control-click it in the sidebar and choose **Stop Tidying**. This deletes its memory and its record of moves. The log keeps the old lines until you delete `log.jsonl`.
 
